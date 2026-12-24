@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>Plný grip</title>
-  <script type="module" crossorigin src="./assets/index-dxDKpzDF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BtkaeMtr.css">
+  <script type="module" crossorigin src="./assets/index--Iu7meZ8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-rzCEW2Jn.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-192.png">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -18,48 +18,50 @@
   <div id="place"><p><b id="pos">6</b><span id="of">/8</span><small id="lap">KOLO 1/3</small></p><ol id="order"></ol></div>
   <div id="times"><b id="now">0:00.00</b><p>Nejlepší <span id="best">–</span></p></div>
   <canvas id="map" width="300" height="300"></canvas>
-  <div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#0c1016" fill-opacity=".62"/><g id="ticks"></g><path id="red" fill="none" stroke="#e3242c" stroke-width="9"/><path id="track0" fill="none" stroke="#f4f1ea" stroke-opacity=".2" stroke-width="9"/><path id="needle" fill="none" stroke="#f4f1ea" stroke-width="9"/></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div>
+  <div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div>
   <div id="big"></div><div id="note"></div><div id="delta"></div>
   <button id="cam" aria-label="Změnit kameru"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-2.5h6L17 7h4v12H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="pause" aria-label="Pauza"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="4"/></svg></button>
   <div id="pads"><button data-pad="left" aria-label="Doleva">◀</button><button data-pad="right" aria-label="Doprava">▶</button><button data-pad="brake" aria-label="Brzda">BRZDA</button><button data-pad="gas" aria-label="Plyn">PLYN</button><div id="wheel" aria-label="Volant"><svg viewBox="-100 -100 200 200"><circle r="82" fill="none" stroke="#f4f1ea" stroke-width="17"/><path d="M-80 0H80M0 0V80" stroke="#f4f1ea" stroke-width="14"/><circle r="22" fill="#d8232a"/><path d="M-9-82H9" stroke="#d8232a" stroke-width="19"/></svg></div></div>
 </div>
 <div id="loading"><div id="lights"><i></i><i></i><i></i><i></i><i></i></div><b>PLNÝ <em>GRIP</em></b><span>Připravuji trať</span></div>
-<div id="upright"><b>Otoč iPad na šířku</b></div>
+<div id="upright"><p><b>Otoč iPad na šířku</b><br><small>Když se obraz neotočí, vypni v Ovládacím centru zámek otáčení.</small></p></div>
 <div id="caption" hidden><b></b><span></span></div>
 <button id="skip" hidden>Přeskočit</button>
-<div id="replay" hidden>
-  <p><i></i>OPAKOVÁNÍ <b id="who"></b></p>
-  <div><button id="end">Zpět</button><button id="play" aria-label="Pozastavit nebo pustit">Pauza</button><button id="tempo" aria-label="Rychlost">1×</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Místo v záznamu" /><button id="driver">Další jezdec</button><button id="shot">Kamera: přenos</button></div>
-</div>
 <div id="menu">
   <section id="home">
-    <div id="side"><h1>PLNÝ <em>GRIP</em></h1>
-      <div id="again0"><button id="quick"><small>Jet hned</small><b></b><span></span></button></div>
-      <nav><button id="settings">Nastavení</button><button id="quit">Konec</button><small data-version></small></nav><p id="install" hidden>Přidej si hru na plochu: dole nebo nahoře v Safari klepni na <b>Sdílet</b> a vyber <b>Přidat na plochu</b>. Poběží pak přes celou obrazovku.</p></div>
-    <button id="solo" class="poster"><img src="./assets/race-DJK1aO-4.jpg" alt="" /><span><b>Hrát sám</b><small>Závod, vyřazovák, honička a další</small></span></button>
-    <button id="together" class="poster"><img src="./assets/friends-DyW-mH9_.jpg" alt="" /><span><b>S&nbsp;kamarády</b><small>Přes internet, stačí jim říct kód</small></span></button></section>
+    <img id="scene" src="./assets/home-DvodZDMb.jpg" alt="" />
+    <div id="board"><h1>PLNÝ <em>GRIP</em></h1>
+      <button id="quick" data-letters="JET HNED"></button><p id="last"></p>
+      <button id="solo" data-letters="HRÁT SÁM"></button><button id="together" data-letters="S KAMARÁDY"></button><button id="settings" data-letters="NASTAVENÍ"></button><button id="quit" data-letters="KONEC"></button><small data-version></small></div>
+    <p id="install" hidden>Přidej si hru na plochu: dole nebo nahoře v Safari klepni na <b>Sdílet</b> a vyber <b>Přidat na plochu</b>. Poběží pak přes celou obrazovku.</p></section>
   <section id="setup" hidden>
-    <header><button id="cancel"><i aria-hidden="true">‹</i> Zpět</button><ol id="steps"></ol></header>
-    <h2 id="ask"></h2>
+    <header><button id="cancel"><i aria-hidden="true">‹</i> Zpět</button><h2 id="ask"></h2><ol id="steps"></ol></header>
     <div id="sheet"><p id="carabout"></p><dl id="stats"></dl></div>
     <div id="rules">
-      <div class="for-race"><h3>Počet kol</h3><div class="choice" data-pick="laps"><button data-value="1">1</button><button data-value="3">3</button><button data-value="5">5</button><button data-value="10">10</button><button data-value="20">20</button></div><p id="long"></p></div>
-      <div class="for-tag"><h3>Jak dlouho</h3><div class="choice" data-pick="minutes"><button data-value="2">2 minuty</button><button data-value="3">3 minuty</button><button data-value="5">5 minut</button></div></div>
-      <div class="for-solo"><h3>Kolik soupeřů</h3><div class="choice grid" data-pick="rivals"></div></div>
-      <div class="for-room"><h3>Kolik aut přidá počítač</h3><div class="choice" data-pick="bots"></div></div><p id="foesnote"></p>
-      <div><h3 id="levelask">Jak dobří jsou</h3><div class="choice" data-pick="level"><button data-value="0.86">Lehcí</button><button data-value="0.92">Střední</button><button data-value="0.98">Těžcí</button></div><p id="hard"></p></div></div>
+      <section><h3><span id="rulesname"></span><small id="long"></small></h3>
+        <div class="line for-race"><span>Počet kol</span><div class="count"><button data-count="-1" aria-label="O kolo méně">‹</button><b id="lapcount" aria-live="polite">2</b><button data-count="1" aria-label="O kolo více">›</button></div></div>
+        <div class="line for-tag"><span>Délka hry</span><div class="choice" data-pick="minutes"><button data-value="2">2 min</button><button data-value="3">3 min</button><button data-value="5">5 min</button></div></div>
+        <div class="line for-solo"><span>Počet soupeřů</span><div class="choice" data-pick="rivals"></div></div>
+        <div class="line for-room"><span>Auta počítače</span><div class="choice" data-pick="bots"></div></div>
+        <div class="line"><span id="levelask"></span><div class="choice" data-pick="level"><button data-value="0.86"></button><button data-value="0.92"></button><button data-value="0.98"></button></div></div>
+        <div id="tempo"><div id="meter" aria-hidden="true"></div><p id="hard"></p></div></section>
+      <section id="aids"><h3><span>Pomoc při jízdě</span><small>Platí pro všechny závody</small></h3>
+        <div class="pair"><div class="line"><span>Brzdění</span><div class="choice" data-pick="brake"><button data-value="0">Vyp.</button><button data-value="1">Nízká</button><button data-value="2">Vysoká</button></div></div>
+          <div class="line"><span>Zatáčení</span><div class="choice" data-pick="steer"><button data-value="0">Vyp.</button><button data-value="1">Nízká</button><button data-value="2">Vysoká</button></div></div>
+          <label class="line">Proti smyku<input type="checkbox" data-set="stability" /></label><label class="line">Ideální stopa<input type="checkbox" data-set="guide" /></label></div></section></div>
+    <aside id="ticket"><svg viewBox="0 0 300 190" aria-hidden="true"><path id="course" /></svg><b id="ticketname"></b><dl id="ticketdata"></dl></aside>
     <footer><div id="modes"></div><div id="cars" class="cards"></div><div id="circuits" class="cards"></div><label id="ghostrow" class="switch">Jet proti duchovi nejlepšího kola<input type="checkbox" data-set="ghost" /></label><button id="start"></button></footer></section>
-  <section id="friends" hidden><header><button id="friendsback"><i aria-hidden="true">‹</i> Zpět</button></header><h2>Hra s kamarády</h2>
+  <section id="friends" hidden><header><button id="friendsback"><i aria-hidden="true">‹</i> Zpět</button><h2>Hra s kamarády</h2></header>
     <label>Tvoje jméno<input type="text" id="myname" maxlength="12" placeholder="Hráč" autocomplete="off" spellcheck="false" /></label>
     <div class="two"><div><h3>Založit hru</h3><p>Dostaneš kód a řekneš ho kamarádům. Ty vybíráš, co se pojede.</p><button id="found" class="main">Založit hru</button></div>
       <div><h3>Přidat se</h3><p>Opiš kód, který ti kamarád řekl.</p><input type="text" id="where" maxlength="8" placeholder="KÓD" aria-label="Kód hry" autocomplete="off" spellcheck="false" /><button id="join" class="main">Přidat se</button></div></div>
     <p id="trouble" role="status"></p><p class="fine">Spojuje vás bezplatná veřejná služba PeerJS. Hra pak jde přímo mezi vašimi počítači, takže si navzájem vidí internetovou adresu. Hraj jen s lidmi, které znáš.</p></section>
-  <section id="lobby" hidden><header><button id="quitroom"><i aria-hidden="true">‹</i> Opustit hru</button></header>
+  <section id="lobby" hidden><header><button id="quitroom"><i aria-hidden="true">‹</i> Opustit hru</button><h2>Místnost</h2></header>
     <div class="two"><div><h3>Kód hry</h3><p id="codeline"><b id="code"></b><button id="copy">Kopírovat</button></p><h3>Kdo jede</h3><ul id="people"></ul></div>
       <div><h3>Co se pojede</h3><p id="what"></p><button id="change">Změnit hru</button></div></div>
-    <footer><p id="waiting" role="status"></p><button id="launch">Na start</button></footer></section>
-  <section id="stop" class="list" hidden><h2>Pauza</h2><button id="resume" class="main">Pokračovat</button><button id="rescue">Vrátit auto na trať</button><button id="again">Znovu od startu</button><button id="settings2">Nastavení</button><button id="leave">Hlavní menu</button><small data-version></small></section>
-  <section id="results" class="list" hidden><h2 id="verdict"></h2><table id="table"></table><button id="again2" class="main">Jet znovu</button><button id="watch">Přehrát závod</button><button id="leave2">Hlavní menu</button></section>
+    <footer><p id="waiting" role="status"></p><button id="keep" hidden>Počkat</button><button id="launch">Na start</button></footer></section>
+  <section id="stop" class="list" hidden><h2>Pauza</h2><button id="resume" class="main">Pokračovat</button><button id="again">Znovu od startu</button><button id="settings2">Nastavení</button><button id="leave">Hlavní menu</button><small data-version></small></section>
+  <section id="results" class="list" hidden><h2 id="verdict"></h2><table id="table"></table><button id="again2" class="main">Jet znovu</button><button id="leave2">Hlavní menu</button></section>
   <section id="options" hidden><header><button id="back"><i aria-hidden="true">‹</i> Zpět</button><h2>Nastavení</h2></header>
     <div class="columns">
       <div><h3>Pomoc při jízdě</h3>
@@ -72,11 +74,12 @@
         <label class="switch">Automatický plyn<input type="checkbox" data-set="autoGas" /></label>
         <label class="row">Citlivost řízení<input type="range" min="0.6" max="1.6" step="0.1" data-set="sensitivity" /></label>
         <div class="row" id="ipad">Řízení<div class="choice" data-pick="steering"><button data-value="buttons">Tlačítka</button><button data-value="tilt">Naklánění</button><button data-value="wheel">Volant</button></div></div>
-        <p id="tiltnote" role="status"></p><dl id="keys"><div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>zatáčení</dd></div><div><dt><kbd>↑</kbd></dt><dd>plyn</dd></div><div><dt><kbd>↓</kbd></dt><dd>brzda</dd></div><div><dt><kbd>C</kbd></dt><dd>kamera</dd></div><div><dt><kbd>R</kbd></dt><dd>zpět na trať</dd></div><div><dt><kbd>Esc</kbd></dt><dd>pauza</dd></div><div><dt><kbd>F11</kbd></dt><dd>celá obrazovka</dd></div></dl></div>
+        <p id="tiltnote" role="status"></p><dl id="keys"><div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>zatáčení</dd></div><div><dt><kbd>↑</kbd></dt><dd>plyn</dd></div><div><dt><kbd>↓</kbd></dt><dd>brzda</dd></div><div><dt><kbd>C</kbd></dt><dd>kamera</dd></div><div><dt><kbd>Esc</kbd></dt><dd>pauza</dd></div><div><dt><kbd>F11</kbd></dt><dd>celá obrazovka</dd></div></dl></div>
       <div><h3>Obraz a zvuk</h3>
         <div class="row">Grafika<div class="choice" data-pick="quality"><button data-value="high">Vysoká</button><button data-value="low">Úsporná</button></div></div>
         <label class="row">Hlasitost<input type="range" min="0" max="1" step="0.05" data-set="volume" /></label>
-        <label class="switch">Záběry před startem<input type="checkbox" data-set="intro" /></label></div></div></section>
+        <label class="switch">Záběry před startem<input type="checkbox" data-set="intro" /></label>
+        <p id="credits">Motor formule je sestřih skutečných nahrávek vozů Williams FW32 (2010) a Ferrari F60 (2009), autor Edvvc, Wikimedia Commons, licence CC BY-SA 3.0. Průjezd závodního pole nahrál Ears68, Freesound, CC0.</p></div></div></section>
 </div>
   <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));</script>
 </body>
