@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>Plný grip</title>
-  <script type="module" crossorigin src="./assets/index--Iu7meZ8.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-rzCEW2Jn.css">
+  <script type="module" crossorigin src="./assets/index-U0Zzurhp.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B4JFSA40.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-192.png">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -21,7 +21,7 @@
   <div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div>
   <div id="big"></div><div id="note"></div><div id="delta"></div>
   <button id="cam" aria-label="Změnit kameru"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-2.5h6L17 7h4v12H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="pause" aria-label="Pauza"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="4"/></svg></button>
-  <div id="pads"><button data-pad="left" aria-label="Doleva">◀</button><button data-pad="right" aria-label="Doprava">▶</button><button data-pad="brake" aria-label="Brzda">BRZDA</button><button data-pad="gas" aria-label="Plyn">PLYN</button><div id="wheel" aria-label="Volant"><svg viewBox="-100 -100 200 200"><circle r="82" fill="none" stroke="#f4f1ea" stroke-width="17"/><path d="M-80 0H80M0 0V80" stroke="#f4f1ea" stroke-width="14"/><circle r="22" fill="#d8232a"/><path d="M-9-82H9" stroke="#d8232a" stroke-width="19"/></svg></div></div>
+  <div id="pads"><button data-pad="left" aria-label="Doleva">◀</button><button data-pad="right" aria-label="Doprava">▶</button><button class="pedal" data-pad="brake" aria-label="Brzda"><svg viewBox="0 0 130 150" aria-hidden="true"><path class="arm" d="M56 92h18l5 52H51z"/><path class="plate" d="M22 14Q65 4 108 14q14 3 14 17l-5 51q-2 13-15 14-37 5-74 0-13-1-15-14L8 31q0-14 14-17z"/><g class="rib"><rect x="26" y="28" width="78" height="7" rx="3.5"/><rect x="26" y="43" width="78" height="7" rx="3.5"/><rect x="26" y="58" width="78" height="7" rx="3.5"/><rect x="26" y="73" width="78" height="7" rx="3.5"/></g></svg></button><button class="pedal" data-pad="gas" aria-label="Plyn"><svg viewBox="0 0 130 150" aria-hidden="true"><path class="arm" d="M58 128h22v18H54z"/><path class="plate" d="M50 6h36q13 0 13 14l-7 104q-1 13-14 13H52q-13 0-13-13L36 20Q36 6 50 6z"/><g class="rib"><rect x="49" y="22" width="37" height="7" rx="3.5"/><rect x="49" y="38" width="37" height="7" rx="3.5"/><rect x="49" y="54" width="37" height="7" rx="3.5"/><rect x="49" y="70" width="37" height="7" rx="3.5"/><rect x="49" y="86" width="37" height="7" rx="3.5"/><rect x="49" y="102" width="37" height="7" rx="3.5"/><rect x="49" y="118" width="37" height="7" rx="3.5"/></g></svg></button><div id="wheel" aria-label="Volant"><svg viewBox="-100 -100 200 200"><circle r="82" fill="none" stroke="#f4f1ea" stroke-width="17"/><path d="M-80 0H80M0 0V80" stroke="#f4f1ea" stroke-width="14"/><circle r="22" fill="#d8232a"/><path d="M-9-82H9" stroke="#d8232a" stroke-width="19"/></svg></div></div>
 </div>
 <div id="loading"><div id="lights"><i></i><i></i><i></i><i></i><i></i></div><b>PLNÝ <em>GRIP</em></b><span>Připravuji trať</span></div>
 <div id="upright"><p><b>Otoč iPad na šířku</b><br><small>Když se obraz neotočí, vypni v Ovládacím centru zámek otáčení.</small></p></div>
@@ -29,10 +29,11 @@
 <button id="skip" hidden>Přeskočit</button>
 <div id="menu">
   <section id="home">
-    <img id="scene" src="./assets/home-DvodZDMb.jpg" alt="" />
-    <div id="board"><h1>PLNÝ <em>GRIP</em></h1>
-      <button id="quick" data-letters="JET HNED"></button><p id="last"></p>
-      <button id="solo" data-letters="HRÁT SÁM"></button><button id="together" data-letters="S KAMARÁDY"></button><button id="settings" data-letters="NASTAVENÍ"></button><button id="quit" data-letters="KONEC"></button><small data-version></small></div>
+    <button id="solo"><img src="./assets/cut-solo-RNB5Kf3c.webp" alt="" /><b>HRÁT<br />SÁM</b></button>
+    <button id="together"><b>S KAMARÁDY</b><img src="./assets/cut-friends-D_Kezkde.webp" alt="" /></button>
+    <button id="settings"><b>NASTAVENÍ</b><img src="./assets/cut-settings-CKp4Zkuy.webp" alt="" /></button>
+    <button id="quit"><b>KONEC</b></button>
+    <h1>PLNÝ <em>GRIP</em></h1><small data-version></small>
     <p id="install" hidden>Přidej si hru na plochu: dole nebo nahoře v Safari klepni na <b>Sdílet</b> a vyber <b>Přidat na plochu</b>. Poběží pak přes celou obrazovku.</p></section>
   <section id="setup" hidden>
     <header><button id="cancel"><i aria-hidden="true">‹</i> Zpět</button><h2 id="ask"></h2><ol id="steps"></ol></header>
@@ -74,7 +75,7 @@
         <label class="switch">Automatický plyn<input type="checkbox" data-set="autoGas" /></label>
         <label class="row">Citlivost řízení<input type="range" min="0.6" max="1.6" step="0.1" data-set="sensitivity" /></label>
         <div class="row" id="ipad">Řízení<div class="choice" data-pick="steering"><button data-value="buttons">Tlačítka</button><button data-value="tilt">Naklánění</button><button data-value="wheel">Volant</button></div></div>
-        <p id="tiltnote" role="status"></p><dl id="keys"><div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>zatáčení</dd></div><div><dt><kbd>↑</kbd></dt><dd>plyn</dd></div><div><dt><kbd>↓</kbd></dt><dd>brzda</dd></div><div><dt><kbd>C</kbd></dt><dd>kamera</dd></div><div><dt><kbd>Esc</kbd></dt><dd>pauza</dd></div><div><dt><kbd>F11</kbd></dt><dd>celá obrazovka</dd></div></dl></div>
+        <p id="tiltnote" role="status"></p><dl id="keys"><div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>zatáčení</dd></div><div><dt><kbd>↑</kbd></dt><dd>plyn</dd></div><div><dt><kbd>↓</kbd></dt><dd>brzda</dd></div><div><dt><kbd>C</kbd></dt><dd>kamera</dd></div><div><dt><kbd>Esc</kbd><kbd>P</kbd></dt><dd>pauza</dd></div><div><dt><kbd>F11</kbd></dt><dd>celá obrazovka</dd></div></dl></div>
       <div><h3>Obraz a zvuk</h3>
         <div class="row">Grafika<div class="choice" data-pick="quality"><button data-value="high">Vysoká</button><button data-value="low">Úsporná</button></div></div>
         <label class="row">Hlasitost<input type="range" min="0" max="1" step="0.05" data-set="volume" /></label>
