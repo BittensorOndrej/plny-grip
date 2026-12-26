@@ -6,8 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>Plný grip</title>
 <script>if (navigator.standalone) document.documentElement.classList.add('home');</script>
-  <script type="module" crossorigin src="./assets/index-BQBk-9Nw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-xU5CH7ld.css">
+  <script type="module" crossorigin src="./assets/index-Cw6gCuQA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-mQrs6ccO.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-192.png">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -50,7 +50,7 @@
         <div class="line for-solo not-tag"><span>Počet soupeřů</span><div class="choice" data-pick="rivals"></div></div>
         <div class="line for-solo for-tag"><span>Počet soupeřů</span><div class="choice" data-pick="chasers"></div></div>
         <div class="line for-room"><span>Auta počítače</span><div class="choice" data-pick="bots"></div></div>
-        <div class="line"><span id="levelask"></span><div class="choice" data-pick="level"><button data-value="0.86"></button><button data-value="0.92"></button><button data-value="0.98"></button></div></div>
+        <div class="line not-timed"><span>Síla soupeřů</span><div class="choice" data-pick="level"><button data-value="0.86">Lehcí</button><button data-value="0.92">Střední</button><button data-value="0.98">Těžcí</button></div></div>
         <div id="tempo"><div id="meter" aria-hidden="true"></div><p id="hard"></p></div></section>
       <section id="aids"><h3><span>Pomoc při jízdě</span><small>Platí pro všechny závody</small></h3>
         <div class="pair"><div class="line"><span>Brzdění</span><div class="choice" data-pick="brake"><button data-value="0">Vyp.</button><button data-value="1">Nízká</button><button data-value="2">Vysoká</button></div></div>
@@ -65,7 +65,7 @@
     <p id="trouble" role="status"></p><p class="fine">Spojuje vás bezplatná veřejná služba PeerJS. Hra pak jde přímo mezi vašimi počítači, takže si navzájem vidí internetovou adresu. Hraj jen s lidmi, které znáš.</p></section>
   <section id="lobby" hidden><header><button id="quitroom"><i aria-hidden="true">‹</i> Opustit hru</button><h2>Místnost</h2></header>
     <div class="two"><div><h3>Kód hry</h3><p id="codeline"><b id="code"></b><button id="copy">Kopírovat</button></p><h3>Kdo jede</h3><ul id="people"></ul></div>
-      <div><h3>Co se pojede</h3><p id="what"></p><button id="change">Změnit hru</button></div></div>
+      <div><h3>Co se pojede</h3><p id="what"></p><button id="change">Změnit hru</button><h3><label for="nick">Tvoje přezdívka</label></h3><form id="nickrow"><input type="text" id="nick" maxlength="12" placeholder="Napiš přezdívku" autocomplete="off" spellcheck="false" enterkeyhint="done" /><button id="nickok">Potvrdit</button></form></div></div>
     <footer><p id="waiting" role="status"></p><button id="keep" hidden>Počkat</button><button id="launch">Na start</button></footer></section>
   <section id="stop" class="list" hidden><h2>Pauza</h2><button id="resume" class="main">Pokračovat</button><button id="again">Znovu od startu</button><button id="settings2">Nastavení</button><button id="tune">Dílna: pohled a plynulost</button><button id="leave">Hlavní menu</button><small data-version></small></section>
   <div id="sure" role="alertdialog" aria-modal="true" aria-labelledby="sureask" hidden><div><h2 id="sureask">Opravdu chceš jet znovu od startu?</h2><button id="yes">Ano</button><button id="no">Ne</button></div></div>
@@ -87,7 +87,7 @@
         <div class="row">Grafika<div class="choice" data-pick="quality"><button data-value="high">Vysoká</button><button data-value="low">Úsporná</button></div></div>
         <p id="later" role="status" hidden>Grafika se změní, až se vrátíš do hlavního menu.</p>
         <label class="row">Hlasitost<input type="range" min="0" max="1" step="0.05" data-set="volume" /></label>
-        <label class="switch">Tiché hučení v menu<input type="checkbox" data-set="music" /></label>
+        <label class="switch">Tichý motor v menu<input type="checkbox" data-set="music" /></label>
         <label class="switch">Záběry před startem<input type="checkbox" data-set="intro" /></label>
         <p id="credits">Motor formule je sestřih skutečných nahrávek vozů Williams FW32 (2010) a Ferrari F60 (2009), autor Edvvc, Wikimedia Commons, licence CC BY-SA 3.0. Průjezd závodního pole nahrál Ears68, Freesound, CC0.</p></div></div></section>
 </div>
