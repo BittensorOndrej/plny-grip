@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>Plný grip</title>
-<script>if (navigator.standalone) document.documentElement.classList.add('home');</script>
-  <script type="module" crossorigin src="./assets/index-yCIs20AC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BfmNcKGh.css">
+<script>if (navigator.standalone && !/iPhone/.test(navigator.userAgent)) document.documentElement.classList.add('home');</script>
+  <script type="module" crossorigin src="./assets/index-CDUBxPno.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DV52pPAc.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon-192.png">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -17,7 +17,7 @@
 <div id="strip" aria-hidden="true"></div>
 <canvas id="view"></canvas>
 <div id="hud" hidden>
-  <div id="place"><p><b id="pos">6</b><span id="of">/8</span><small id="lap">KOLO 1/3</small></p><ol id="order"></ol></div>
+  <div id="place"><p><b id="pos">6</b><span id="of">/8</span><small id="lap">KOLO 1/3</small></p><ol id="order"></ol><div id="jokes" hidden><b></b></div></div>
   <div id="times"><b id="now">0:00.00</b><p>Nejlepší <span id="best">–</span></p></div>
   <canvas id="map" width="300" height="300"></canvas>
   <div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div>
@@ -28,7 +28,7 @@
   <div id="pads"><button data-pad="left" aria-label="Doleva">◀</button><button data-pad="right" aria-label="Doprava">▶</button><button class="pedal" data-pad="brake" aria-label="Brzda"><svg viewBox="0 0 130 150" aria-hidden="true"><path class="arm" d="M56 92h18l5 52H51z"/><path class="plate" d="M22 14Q65 4 108 14q14 3 14 17l-5 51q-2 13-15 14-37 5-74 0-13-1-15-14L8 31q0-14 14-17z"/><g class="rib"><rect x="26" y="28" width="78" height="7" rx="3.5"/><rect x="26" y="43" width="78" height="7" rx="3.5"/><rect x="26" y="58" width="78" height="7" rx="3.5"/><rect x="26" y="73" width="78" height="7" rx="3.5"/></g></svg></button><button class="pedal" data-pad="gas" aria-label="Plyn"><svg viewBox="0 0 130 150" aria-hidden="true"><path class="arm" d="M58 128h22v18H54z"/><path class="plate" d="M50 6h36q13 0 13 14l-7 104q-1 13-14 13H52q-13 0-13-13L36 20Q36 6 50 6z"/><g class="rib"><rect x="49" y="22" width="37" height="7" rx="3.5"/><rect x="49" y="38" width="37" height="7" rx="3.5"/><rect x="49" y="54" width="37" height="7" rx="3.5"/><rect x="49" y="70" width="37" height="7" rx="3.5"/><rect x="49" y="86" width="37" height="7" rx="3.5"/><rect x="49" y="102" width="37" height="7" rx="3.5"/><rect x="49" y="118" width="37" height="7" rx="3.5"/></g></svg></button><div id="wheel" aria-label="Volant"><svg viewBox="-100 -100 200 200"><circle r="82" fill="none" stroke="#f4f1ea" stroke-width="17"/><path d="M-80 0H80M0 0V80" stroke="#f4f1ea" stroke-width="14"/><circle r="22" fill="#d8232a"/><path d="M-9-82H9" stroke="#d8232a" stroke-width="19"/></svg></div></div>
 </div>
 <div id="loading"><div id="lights"><i></i><i></i><i></i><i></i><i></i></div><b>PLNÝ <em>GRIP</em></b><span>Připravuji trať</span></div>
-<div id="upright"><p><b>Otoč iPad na šířku</b><br><small>Když se obraz neotočí, vypni v Ovládacím centru zámek otáčení.</small></p></div>
+<div id="upright"><p><b>Otoč <span class="device">iPad</span> na šířku</b><br><small>Když se obraz neotočí, vypni v Ovládacím centru zámek otáčení.</small></p></div>
 <div id="caption" hidden><b></b><span></span></div>
 <button id="skip" hidden>Přeskočit</button>
 <div id="menu">
@@ -68,7 +68,7 @@
     <footer><p id="waiting" role="status"></p><button id="keep" hidden>Počkat</button><button id="launch">Na start</button></footer></section>
   <section id="stop" class="list" hidden><h2>Pauza</h2><button id="resume" class="main">Pokračovat</button><button id="again">Znovu od startu</button><button id="settings2">Nastavení</button><button id="tune">Dílna: pohled a plynulost</button><button id="leave">Hlavní menu</button><small data-version></small></section>
   <div id="sure" role="alertdialog" aria-modal="true" aria-labelledby="sureask" hidden><div><h2 id="sureask">Opravdu chceš jet znovu od startu?</h2><button id="yes">Ano</button><button id="no">Ne</button></div></div>
-  <section id="results" class="list" hidden><h2 id="verdict"></h2><table id="table"></table><button id="again2" class="main">Jet znovu</button><button id="leave2">Hlavní menu</button></section>
+  <section id="results" class="list" hidden><h2 id="verdict"></h2><div id="tablebox"><table id="table"></table></div><button id="again2" class="main">Jet znovu</button><button id="leave2">Hlavní menu</button></section>
   <section id="options" hidden><header><button id="back"><i aria-hidden="true">‹</i> Zpět</button><h2>Nastavení</h2></header>
     <div class="columns">
       <div><h3>Pomoc při jízdě</h3>
