@@ -7,9 +7,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>Full Grip</title>
+<link rel="preload" as="image" type="image/jpeg" href="./assets/asphalt-small-BZXgqD8m.jpg" crossorigin="anonymous" />
 <script>if (navigator.standalone && !/iPhone/.test(navigator.userAgent)) document.documentElement.classList.add('home');</script>
-  <script type="module" crossorigin src="./assets/index-BwzXkYzp.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Pkky7zew.css">
+  <script type="module" crossorigin src="./assets/index-BLHyZJxa.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DUTRvnT2.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./logo-192.png" type="image/png" sizes="192x192">
   <meta name="apple-mobile-web-app-title" content="Full Grip">
@@ -21,7 +22,7 @@
   <div id="place"><p><b id="pos">6</b><span id="of">/8</span><small id="lap">Lap 1/3</small></p><div id="task" hidden><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 21V4M6 4h12l-3 4.5 3 4.5H6"/></svg></i><p><small>Goal</small><b></b></p></div><ol id="order"></ol><div id="jokes" hidden><b></b></div></div>
   <div id="times"><b id="now">0:00.00</b><p>Best <span id="best">–</span></p></div>
   <canvas id="map" width="300" height="300"></canvas>
-  <div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div>
+  <div id="gauge"><div id="dash"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b id="gear">1</b><p><b id="speed">0</b><small>km/h</small></p></div></div>
   <div id="life" hidden><i></i><b id="lifetext"></b></div><div id="big"></div><div id="note"></div><div id="delta"></div>
   <button id="cam" aria-label="Change the camera"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-2.5h6L17 7h4v12H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="4"/></svg></button>
   <div id="bench" hidden><h2>Workshop <small id="benchcar"></small></h2>
@@ -94,6 +95,6 @@
         <label class="switch">Pre-race intro<input type="checkbox" data-set="intro" /></label>
         <p id="credits">The formula engine is edited from real recordings of the Williams FW32 (2010) and the Ferrari F60 (2009) by Edvvc, Wikimedia Commons, licence CC BY-SA 3.0. The passing field was recorded by Ears68, Freesound, CC0.</p></div></div></section>
 </div>
-  <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));</script>
+  <script>if ('serviceWorker' in navigator) addEventListener('ready', (e) => navigator.serviceWorker.register(e.detail ? './sw.js?small' : './sw.js').catch(() => {}));</script>
 </body>
 </html>
